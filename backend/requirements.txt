@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+transformers
+torch
+sentencepiece
+tokenizers
+pytest
+pytest-cov
+coverage
+black
+flake8
